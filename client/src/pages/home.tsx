@@ -243,6 +243,7 @@ export default function Home() {
     '/search': { pt: 'Procura uma música através do YouTube' },
     '/lyrics': { pt: 'Mostra a letra da música atual' },
     '/language': { pt: 'Muda o idioma do bot' },
+    '/donate': { pt: 'Apoiar o projeto Nyxro, ver a meta mensal, ranking e formas de doações' }
   };
 
   const allCommands = [
@@ -277,6 +278,7 @@ export default function Home() {
     { cmd: '/botinfo', desc: 'Display bot information', usage: '/botinfo', category: 'utility', dev: false },
     { cmd: '/help', desc: 'Show help and commands', usage: '/help', category: 'utility', dev: false },
     { cmd: '/language', desc: 'Change the bot language', usage: '/language <language>', category: 'utility', dev: true },
+    { cmd: '/language', desc: 'Support the Nyxro project, view the monthly goal, rankings, and ways to donate', usage: '/donate', category: 'utility', dev: false },
   ];
 
   const getCommandDesc = (cmd: string) => {
