@@ -278,7 +278,7 @@ export default function Home() {
     { cmd: '/botinfo', desc: 'Display bot information', usage: '/botinfo', category: 'utility', dev: false },
     { cmd: '/help', desc: 'Show help and commands', usage: '/help', category: 'utility', dev: false },
     { cmd: '/language', desc: 'Change the bot language', usage: '/language <language>', category: 'utility', dev: true },
-    { cmd: '/donate', desc: 'Support the Nyxro project; view the donor ranking and donation options.', usage: '/donate', category: 'utility', dev: false },
+    { cmd: '/donate', desc: 'Support the Nyxro project; view the donor ranking and donation options.', usage: '/donate', category: 'utility', dev: true },
   ];
 
   const getCommandDesc = (cmd: string) => {
